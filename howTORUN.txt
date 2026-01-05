@@ -1,0 +1,5 @@
+cd ./password-validator/
+npm run dev
+
+to stop the code : control + c 
+next steps: fix the IU 
